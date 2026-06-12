@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+pyremote_data/certs/
+pyremote_data/logs/
+server/pyremote_data/users.json
+server/received/*
+!server/received/.gitkeep
+dist/
+build/
+*.spec.bak
